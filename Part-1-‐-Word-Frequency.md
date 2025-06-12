@@ -2,7 +2,7 @@
 
 The task is to write a well-documented Python program to print the top 10th to 20th words in [The Art of Public Speaking](https://www.gutenberg.org/cache/epub/16317/pg16317.txt) by frequency. Third party libraries are not allowed.
 
-# Sample output
+# Sample Output
 
 ```
 Words ranked from 10th to 20th by frequency:
