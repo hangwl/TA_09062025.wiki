@@ -83,3 +83,7 @@ For a cleaner application, custom error and not-found pages are implemented in t
 This project may be extended in the future to include other user authenticated features such as allowing users to manage their own bookshelves. If the application is to be deployed, understanding of the [OAuth 2.0 protocol](https://developers.google.com/identity/protocols/oauth2) will be essential.
 
 [NextAuth.js](https://next-auth.js.org/) is a popular authentication library for Next.js applications that developers can consider to implement a user login system.
+
+# Further Details
+
+For further details on the available features of the application, please refer to the following [README](https://github.com/hangwl/TA_09062025/tree/main/P2/app).
